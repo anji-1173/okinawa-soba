@@ -1513,6 +1513,7 @@
 "マルヨ製麺": {
 "id": "111",
 "photos": [
+"photos/111/01.jpg",
 "photos/111/02.jpg",
 "photos/111/03.jpg",
 "photos/111/04.jpg",
@@ -1526,8 +1527,7 @@
 "photos/111/12.jpg",
 "photos/111/13.jpg",
 "photos/111/14.jpg",
-"photos/111/15.jpg",
-"photos/111/01.jpg"
+"photos/111/15.jpg"
 ]
 },
 "三丁目そば": {
